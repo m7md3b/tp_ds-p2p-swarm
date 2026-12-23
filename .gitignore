@@ -1,0 +1,19 @@
+# Runtime-generated payloads, logs, and verification snapshots
+data/
+logs/
+evidence/
+.pids/
+*.pid
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.vscode/
+.idea/
